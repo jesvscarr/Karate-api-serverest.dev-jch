@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"/>
+    <link rel="stylesheet" href="res/bootstrap.min.css" type="text/css"/>
+    <link rel="stylesheet" href="res/karate-report.css" type="text/css"/>
+    <link rel="shortcut icon" href="favicon.ico"/>
+    <script type="text/javascript" src="res/jquery.min.js"></script>
+    <script type="text/javascript" src="res/jquery.tablesorter.min.js"></script>
+    <script type="text/javascript" src="res/jquery-ui.min.js"></script>
+    <script type="text/javascript" src="res/bootstrap.min.js"></script>
+    <script type="text/javascript" src="res/karate-report.js"></script>
+    <script type="text/javascript" src="res/Resemble.js"></script>
+    <script>
+!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.async=!0,p.src=s.api_host+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
+  api_host:'https://app.posthog.com',
+  persistence:'localStorage',
+  autocapture:false,
+  capture_pageview:false,
+  api_transport:'sendBeacon',
+  loaded: function(posthog) { 
+    posthog.capture("report_feature",{distinct_id:"4037748d-4714-41f7-8bf1-7f0b46b4419e",karate_version:"1.4.0",karate_meta:null});
+  }
+});
+</script>
+
+    <title>resources.features.usuarios.getUsuarios</title>
+  </head>
+  <body>
+    <div id="root-container">
+      <div id="leftnav">
+        
+        <div>
+  <div class="nav-logo">
+    <a href="https://karatelabs.io">
+      <img src="karate-labs-logo-ring.svg" alt="Karate Labs"/>
+    </a>
+    <div class="nav-count">
+      <div id="nav-pass" class="bg-success">1</div>
+      <div id="nav-fail" class="bg-danger">0</div>
+    </div>
+  </div>
+  <div id="nav-env">
+    <div></div>
+  </div>
+  <div id="nav-type">
+    <div>Scenarios</div>
+  </div>
+  <div id="nav-date">
+    <div>2026-03-15 11:43:29 a. m.</div>
+  </div>
+</div>
+
+        <div class="nav-container">
+          <div class="nav-item passed">
+            <a href="#[1:8]"><span>[1:8]</span> <span>Obtener todos los usuarios</span></a>
+          </div>
+        </div>
+      </div>
+      <div id="content">
+        <div class="page-heading alert alert-primary">
+          <a href="karate-summary.html">Summary</a><span class="feature-label">|</span>
+          <a href="karate-tags.html">Tags</a><span class="feature-label">|</span>
+          <span class="feature-label">Feature:</span>
+          <span class="feature-path">resources/features/usuarios/getUsuarios.feature</span><span class="feature-label">|</span>
+          <span class="feature-name">Obtener lista de usuarios</span>
+          <span class="feature-description"></span>
+        </div>
+        <div class="scenario">
+          <div class="scenario-heading" id="[1:8]">
+            <div class="heading-container">
+              <div class="scenario-tags">
+                
+              </div>
+              <div class="scenario-keyword">
+                Scenario: <span>[1:8]</span>
+                <span class="scenario-name">Obtener todos los usuarios</span>
+                <span></span>
+              </div>
+            </div>
+            <div class="scenario-time passed">
+              <span>ms:</span>&nbsp;<span>1794</span>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-container" id="[1:8]bg">
+              <div class="step-ref bg-step">&gt;&gt;</div>
+              <div class="step-cell passed">Background:</div>
+            </div>
+            <div class="time-cell passed"></div>
+          </div>
+          <div data-parent="[1:8]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.6">
+      <div class="step-ref bg-step">6</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>url baseUrl</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.9">
+      <div class="step-ref passed">9</div>
+      
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>path &#39;/usuarios&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.10">
+      <div class="step-ref passed">10</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>method GET</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1718</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.10">11:43:28.075 request:
+1 &gt; GET https://serverest.dev/usuarios
+1 &gt; Host: serverest.dev
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/11.0.30)
+1 &gt; Accept-Encoding: gzip,deflate
+
+
+11:43:29.209 response time in milliseconds: 1127
+1 &lt; 200
+1 &lt; access-control-allow-origin: *
+1 &lt; x-dns-prefetch-control: off
+1 &lt; x-frame-options: SAMEORIGIN
+1 &lt; strict-transport-security: max-age=15552000; includeSubDomains
+1 &lt; x-download-options: noopen
+1 &lt; x-content-type-options: nosniff
+1 &lt; x-xss-protection: 1; mode=block
+1 &lt; content-type: application/json; charset=utf-8
+1 &lt; x-cloud-trace-context: 99e899de058ce75a8ad52febf796d562;o=1
+1 &lt; date: Sun, 15 Mar 2026 16:43:27 GMT
+1 &lt; server: Google Frontend
+1 &lt; Content-Length: 6204
+{
+    &quot;quantidade&quot;: 28,
+    &quot;usuarios&quot;: [
+        {
+            &quot;nome&quot;: &quot;isaias8018&quot;,
+            &quot;email&quot;: &quot;isaias8018@gmail.com&quot;,
+            &quot;password&quot;: &quot;test&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;0uxuPY0cbmQhpEz1&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;QA User&quot;,
+            &quot;email&quot;: &quot;qa.1773587558871.3838@test.com&quot;,
+            &quot;password&quot;: &quot;testpassword&quot;,
+            &quot;administrador&quot;: &quot;false&quot;,
+            &quot;_id&quot;: &quot;1wEjSFaOC5D2Bcb4&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;QA User&quot;,
+            &quot;email&quot;: &quot;qa.1773587531075.9560@test.com&quot;,
+            &quot;password&quot;: &quot;testpassword&quot;,
+            &quot;administrador&quot;: &quot;false&quot;,
+            &quot;_id&quot;: &quot;2Vj6CDyZQZ75V5W3&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;isaias8816&quot;,
+            &quot;email&quot;: &quot;isaias8816@gmail.com&quot;,
+            &quot;password&quot;: &quot;test&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;3OEoDOTF3RFSCZSD&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;João da Silva&quot;,
+            &quot;email&quot;: &quot;joao123@email.com&quot;,
+            &quot;password&quot;: &quot;123456&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;7Kboay9nytu1VUrL&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Admin QA&quot;,
+            &quot;email&quot;: &quot;admin.1773587518743.1140@test.com&quot;,
+            &quot;password&quot;: &quot;testpassword&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;7LwLHr8jUNxqaael&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;isaias1742&quot;,
+            &quot;email&quot;: &quot;isaias1742@gmail.com&quot;,
+            &quot;password&quot;: &quot;test&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;AaLgTGMIXcJ7Moaf&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Breno&quot;,
+            &quot;email&quot;: &quot;brenonevessantos1@hotmail.com&quot;,
+            &quot;password&quot;: &quot;breno12345&quot;,
+            &quot;administrador&quot;: &quot;false&quot;,
+            &quot;_id&quot;: &quot;AajCKY3vyqcpNRlJ&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Breno neves santos&quot;,
+            &quot;email&quot;: &quot;brenonevessantos@hotmail.com&quot;,
+            &quot;password&quot;: &quot;Breno12345&quot;,
+            &quot;administrador&quot;: &quot;false&quot;,
+            &quot;_id&quot;: &quot;BDzKRtAfcwRHgBtX&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Admin QA&quot;,
+            &quot;email&quot;: &quot;admin.1773587545795.581@test.com&quot;,
+            &quot;password&quot;: &quot;testpassword&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;Fn7tv1vy24kGGkhT&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Admin QA&quot;,
+            &quot;email&quot;: &quot;admin.1773587531075.6752@test.com&quot;,
+            &quot;password&quot;: &quot;testpassword&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;IQpw58OXBrXmfo8q&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Admin QA&quot;,
+            &quot;email&quot;: &quot;admin.1773587538616.4809@test.com&quot;,
+            &quot;password&quot;: &quot;testpassword&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;VuYwilLddQ33XvlP&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;QA User&quot;,
+            &quot;email&quot;: &quot;qa.1773587569980.4799@test.com&quot;,
+            &quot;password&quot;: &quot;testpassword&quot;,
+            &quot;administrador&quot;: &quot;false&quot;,
+            &quot;_id&quot;: &quot;Y6lWi2lGQVQumqkg&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Admin QA&quot;,
+            &quot;email&quot;: &quot;admin.1773587558871.3142@test.com&quot;,
+            &quot;password&quot;: &quot;testpassword&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;ZnsUUvw0ImXSlfG0&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;QA User&quot;,
+            &quot;email&quot;: &quot;qa.1773587495837.6942@test.com&quot;,
+            &quot;password&quot;: &quot;testpassword&quot;,
+            &quot;administrador&quot;: &quot;false&quot;,
+            &quot;_id&quot;: &quot;cUy8F0404ttOneOE&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Wilbur Fritsch&quot;,
+            &quot;email&quot;: &quot;Katelin.Hirthe6@yahoo.com&quot;,
+            &quot;password&quot;: &quot;123456&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;d1XlFIRxiDU7wQAa&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;QA Automation&quot;,
+            &quot;email&quot;: &quot;qa1773588550306@test.com&quot;,
+            &quot;password&quot;: &quot;123456&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;dkAS4lUq7ZVg7DyM&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;QA User&quot;,
+            &quot;email&quot;: &quot;qa.1773587508247.8985@test.com&quot;,
+            &quot;password&quot;: &quot;testpassword&quot;,
+            &quot;administrador&quot;: &quot;false&quot;,
+            &quot;_id&quot;: &quot;ig1BCtWThJW6ZlBg&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Automation User&quot;,
+            &quot;email&quot;: &quot;qa.1773587586285.48530@test.com&quot;,
+            &quot;password&quot;: &quot;testpassword&quot;,
+            &quot;administrador&quot;: &quot;false&quot;,
+            &quot;_id&quot;: &quot;kxAueAU9atuDOLL9&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Admin QA&quot;,
+            &quot;email&quot;: &quot;admin.1773587569980.3802@test.com&quot;,
+            &quot;password&quot;: &quot;testpassword&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;nSkb8Oaz7IWz5GwQ&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Admin QA&quot;,
+            &quot;email&quot;: &quot;admin.1773587495837.950@test.com&quot;,
+            &quot;password&quot;: &quot;testpassword&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;oo23XMu10z5hEm9I&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Fulano da Silva&quot;,
+            &quot;email&quot;: &quot;beltrano@qa.com.br&quot;,
+            &quot;password&quot;: &quot;teste&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;p7QiM5UCKLUyekXG&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Admin QA&quot;,
+            &quot;email&quot;: &quot;admin.1773587508247.6559@test.com&quot;,
+            &quot;password&quot;: &quot;testpassword&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;pPmT6vlXLWukoJxD&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;QA User&quot;,
+            &quot;email&quot;: &quot;qa.1773587545795.6400@test.com&quot;,
+            &quot;password&quot;: &quot;testpassword&quot;,
+            &quot;administrador&quot;: &quot;false&quot;,
+            &quot;_id&quot;: &quot;r6EyTKdNNX8lS4Wk&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario de Prueba&quot;,
+            &quot;email&quot;: &quot;test3r@mail.com&quot;,
+            &quot;password&quot;: &quot;123456&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;rEBrFhAlMpRlCvnD&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Usuario de Prueba&quot;,
+            &quot;email&quot;: &quot;test@mail.com&quot;,
+            &quot;password&quot;: &quot;123456&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;s3NZXF00aF9RoQag&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;João da Silva&quot;,
+            &quot;email&quot;: &quot;joao123456@email.com&quot;,
+            &quot;password&quot;: &quot;123456&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;wUVZQdUDUF7LnVKA&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;QA User&quot;,
+            &quot;email&quot;: &quot;qa.1773587518743.9592@test.com&quot;,
+            &quot;password&quot;: &quot;testpassword&quot;,
+            &quot;administrador&quot;: &quot;false&quot;,
+            &quot;_id&quot;: &quot;zQValC7VDY5KVCPD&quot;
+        }
+    ]
+}
+
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.11">
+      <div class="step-ref passed">11</div>
+      
+      <div class="step-cell passed">
+        <span>Then</span>&nbsp;<span>status 200</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment">#And match response.quantidade &gt;= 0</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container" id="0.14">
+      <div class="step-ref passed">14</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>assert response.quantidade &gt;= 0</span>
+      </div>
+    </div>
+    <div class="time-cell passed">28</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.15">
+      <div class="step-ref passed">15</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>match response.usuarios == &#39;#array&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">46</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
+
